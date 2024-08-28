@@ -17,4 +17,4 @@ The objective of this iteration is to add an end date to polls, improve the navi
 4. End date is adjustable in admin.
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/oaoak/projects/4).
+All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/oaoak/projects/3/views/2).
