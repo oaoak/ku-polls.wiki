@@ -21,3 +21,6 @@ A workable web app that displays poll questions and allows visitors to select a 
 3. Total votes must be visible for visitor for each choice in a poll. 
 4. Each poll has a publication date (start date) & is visible only on or after this date.
 5. Poll questions and choices are adjustable using the admin interface.
+
+## Tasks
+All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/oaoak/projects/3/views/1).
