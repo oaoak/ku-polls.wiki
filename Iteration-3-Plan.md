@@ -34,4 +34,4 @@ To enhance the polling application by implementing user authentication, ensuring
 4. All project documentation is updated, including the domain model, development plan, and requirements.
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/oaoak/projects/3/views/1).
+All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/oaoak/projects/3/views/3).
