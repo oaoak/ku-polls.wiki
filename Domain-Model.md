@@ -10,4 +10,13 @@ Vote and User classes are introduced to illustrated that many votes are for one 
 
 <img width="1015" alt="Screenshot 2567-09-03 at 14 13 51" src="https://github.com/user-attachments/assets/ada7142a-0c48-46eb-8035-b35e96fa17e5">
 
+Possible way to implement count of votes for given choices:
+
+```python
+def votes(choice: Choice) -> int:
+    """Return the total number of votes for a choice."""
+    return Vote.objects.filter(choice=choice).count()
+
+```
+
 
