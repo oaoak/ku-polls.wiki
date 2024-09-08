@@ -1,5 +1,5 @@
 ## Goal
-To enhance the polling application by implementing user authentication, ensuring only authenticated users can vote or change their votes, and providing clear visual confirmation of voting actions. The iteration also aims to improve user experience through consistent UI design, log key events such as user login, logout, and vote submissions, and update project documentation and testing practices to align with the new features and requirements.
+To enhance the polling application by implementing user authentication, ensuring only authenticated users can vote or change their votes, and providing clear visual confirmation of voting actions. The iteration also aims to improve user experience through consistent UI design, user login, logout, and vote submissions, and update project documentation and testing practices to align with the new features and requirements.
 
 ## Features
 ### User Authentication:
