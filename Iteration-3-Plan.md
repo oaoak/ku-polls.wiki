@@ -13,11 +13,6 @@ To enhance the polling application by implementing user authentication, ensuring
  - Allow users to change their vote during the voting period, with their new vote replacing the old one.
  - Show the user's previous vote when they revisit a poll (e.g., with a pre-selected radio button).
 
-### Logging:
-
- - Log important events such as user login, logout, failed login attempts, and vote submissions.
- - Include user IP addresses in login/logout logs.
-
 ### UI Consistency:
 
  - Display "Login" or "Logout" links in a common header or sidebar across all pages.
