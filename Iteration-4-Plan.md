@@ -16,4 +16,4 @@ The primary goal of this iteration is to develops KU Polls app that can be insta
 4. Version v1.0.0 is tagged and released, with a clear description of features included.
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/oaoak/projects/3/views/3).
+All tasks were recorded on the [Project Board for Iteration 4](https://github.com/users/oaoak/projects/3/views/4).
